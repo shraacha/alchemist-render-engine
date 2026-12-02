@@ -2,7 +2,7 @@
   <img src="https://github.com/shraacha/alchemist-render-engine/blob/main/ReadmeImages/alchemist_logo.png?raw=true"/>
 </p>
 
-*NOTE* this is not the original REPO I used during development. There are some files I could not include here due to school copyright.
+**NOTE** this is not the original repo I used during development. There are some files I could not include here due to school copyright. This code was all written by hand!
 
 Alchemist is a raytracer I wrote for my final solo project in the computer graphics course at the University of Waterloo [CS488](https://student.cs.uwaterloo.ca/~cs488/gallery.html). I was interested in soft lighting, caustic light effects, and emulating realistic textures. To do so, I implemented [photon mapping](https://en.wikipedia.org/wiki/Photon_mapping), distributed raytracing techniques, and an in-depth material system among other features. Since the renderer was CPU bound, I also leveraged multithreading techniques to massively speed up the rendering process. 
 
